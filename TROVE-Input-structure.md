@@ -150,20 +150,26 @@ END
 See, for example, for J=1 
 (h2o_dvr_j0mat_j1.inp)
 3. In the latter example the DIAGONALIZATION section takes the form
-DIAGONALIZER
+
+`DIAGONALIZER
  syev      
  nroots  4000 
  gamma 1 2 3 4
  ZPE  4635.918363747097
-end
+end`
+
+
 or
-DIAGONALIZER
- syev      
- nroots  4000 
- gamma 1 2 
- ZPE  4635.918363747097
- slow  (optional)
-end
+
+`DIAGONALIZER`
+
+ `syev      `
+ `nroots  4000 `
+ `gamma 1 2 `
+ `ZPE  4635.918363747097`
+ `slow  (optional)`
+`end`
+
 The line
 nroots   4000 1000    (number of roots)
 nroots   4000 4000  4000 4000   (number of roots)
