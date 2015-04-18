@@ -1,9 +1,26 @@
 Introduction
 The Hamiltonian operator consists of two parts:
 
-$$
+
+
+    CHECK_POINT
+     hamiltonian read
+     eigenfunc   none
+     contract    read
+     matelem     read 
+    END
+
+
+{code}
+Test
+{code}
+    code block 
+``
+
+
+`$
 H = H_{\rm vib} + \frac{1}{2} \sum_{\alpha \beta} J_{\alpha} G_{\alpha\beta} J_{\beta} + \frac{1}{2} \sum_{\alpha \lambda} (p_\lambda G_{\lambda\alpha} + G_{\lambda\alpha} p_\lambda ) J_{\alpha} 
-$$
+$`
 
 ---
 
@@ -83,12 +100,14 @@ eigenfunc    save
 END
 Parentheses are used for comments and not seen by the program.
 Only when the checkpoint file contr_matelem.chk is created one can do the J>0 calculations using the same executable but slightly different input file. Towards this end the following changes from 'save' to 'read' in the CHECK_POINT section are required (except maybe for EIGENFUNC):
-CHECK_POINT
+
+`CHECK_POINT
  hamiltonian read
  eigenfunc   none
  contract    read
  matelem     read 
-END
+END`
+
 Here eigenfunc should be set to none if the eigenfunctions are not needed to be saved on the disk.
 Besides change Jrot 0 in the BASIS section to the J value required, e.g.
 BASIS
